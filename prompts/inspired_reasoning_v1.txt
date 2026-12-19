@@ -1,0 +1,22 @@
+**Context**
+
+**Paper A (Problem Paper)**
+Paper A{paper_content}
+
+**Paper B (Solution Paper)**
+Technical contribution: {solution_text}
+
+**Instruction**
+
+Explain how the methods, ideas, or components of Paper B could technically inspire or assist in solving the research problem of Paper A.
+Be specific and analytical, referencing key techniques, problem types, or mechanisms that establish the connection.
+
+**Output Format**
+
+Output strictly in JSON (no markdown or additional text):
+
+```
+{
+  "reasoning": "..."
+}
+```

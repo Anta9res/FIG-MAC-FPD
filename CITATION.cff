@@ -1,0 +1,57 @@
+cff-version: 1.2.0
+message: >-
+  If you use the Fine-grained Paper Dataset (FPD) or the FIG construction pipeline,
+  please cite the FIG-MAC paper and this repository.
+title: "FIG-MAC-FPD: Fine-grained Paper Dataset and Fine-grained Inspiration Graph Construction"
+abstract: >-
+  Data engine of FIG-MAC (NLPCC 2026): the Fine-grained Paper Dataset (FPD, 26,917 papers
+  from ACL/EMNLP/NAACL/EACL/AAAI 2019-2024, 21 semantic units, 28 columns) and the pipeline
+  that builds the Fine-grained Inspiration Graph (FIG).
+type: software
+version: 1.0.0
+date-released: "2026-12-19"
+license: MIT
+repository-code: "https://github.com/Anta9res/FIG-MAC-FPD"
+url: "https://arxiv.org/abs/2611.33563"
+authors:
+  - family-names: Huang
+    given-names: Tai
+    affiliation: "Huazhong Agricultural University, Wuhan, China"
+notes: >-
+  The FIG-MAC paper (preferred-citation) is a joint work of Siyuan Chen, Yuping Gao, Tai Huang,
+  Yuling Zhou (equal contribution), Dongyu Su, Tongguan Wang and Ying Sha (corresponding author).
+  Code is licensed under MIT; the dataset and annotations are licensed under CC BY-NC 4.0.
+preferred-citation:
+  type: conference-paper
+  title: "FIG-MAC: A Fine-grained Inspiration Graph Empowered Multi-Agent Collaboration for Automated Scientific Hypothesis Generation"
+  authors:
+    - family-names: Chen
+      given-names: Siyuan
+      affiliation: "Huazhong Agricultural University, Wuhan, China"
+    - family-names: Gao
+      given-names: Yuping
+      affiliation: "Huazhong Agricultural University, Wuhan, China"
+    - family-names: Huang
+      given-names: Tai
+      affiliation: "Huazhong Agricultural University, Wuhan, China"
+    - family-names: Zhou
+      given-names: Yuling
+      affiliation: "Huazhong Agricultural University, Wuhan, China"
+    - family-names: Su
+      given-names: Dongyu
+      affiliation: "Huazhong Agricultural University, Wuhan, China"
+    - family-names: Wang
+      given-names: Tongguan
+      affiliation: "Huazhong Agricultural University, Wuhan, China"
+    - family-names: Sha
+      given-names: Ying
+      affiliation: "Huazhong Agricultural University, Wuhan, China"
+  year: 2026
+  venue: "NLPCC 2026 — 15th National CCF Conference on Natural Language Processing and Chinese Computing"
+  publisher:
+    name: Springer
+  identifiers:
+    - type: doi
+      value: "10.48550/arXiv.2611.33563"
+      description: "arXiv preprint DOI"
+  url: "https://arxiv.org/abs/2611.33563"

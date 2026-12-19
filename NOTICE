@@ -1,0 +1,22 @@
+Third-party notices
+===================
+
+This repository contains code adapted from, or built on top of, the following
+open-source projects. Their licenses apply to the respective portions.
+
+1. HKUDS/LightRAG (MIT License)
+   - URL: https://github.com/HKUDS/LightRAG
+   - File(s): src/graph/process_data.py  (adapted from the LightRAG team's data
+     processing script for custom knowledge-graph insertion; modified for the
+     FIG-MAC paper/RQ/solution graph format)
+   - Other files under src/graph/ (build_custom_kg.py, neo4j_to_json_converter.py,
+     text_matcher.py, check_*.py) interact with the LightRAG-compatible
+     `ainsert_custom_kg` format or prepare its inputs.
+
+2. Third-party Python packages referenced by the code (installed separately, not
+   vendored here) keep their own licenses — e.g. vLLM (Apache-2.0), Unsloth
+   (Apache-2.0 / AGPL-3.0 components), Transformers (Apache-2.0), PyTorch (BSD-3),
+   Neo4j driver (Apache-2.0), PyMySQL (MIT), mysql-connector-python (GPL-2.0 with
+   FOSS exception), pandas (BSD-3), NumPy (BSD-3).
+
+No third-party PDFs, model weights, or datasets are redistributed in this repository.

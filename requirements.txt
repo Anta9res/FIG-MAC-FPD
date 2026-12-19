@@ -1,0 +1,33 @@
+# Core dependencies used across the pipeline (loose list; see env/ for exported environments)
+# --- training (SFT) ---
+torch
+transformers
+datasets
+trl
+peft
+accelerate
+bitsandbytes
+unsloth
+scikit-learn
+# --- inference (vLLM) ---
+vllm
+sentencepiece
+protobuf
+psutil
+# --- data processing ---
+pandas
+numpy
+openpyxl
+tqdm
+tiktoken
+# --- PDF / text ---
+PyMuPDF
+unstructured
+pdfminer.six
+# --- APIs & databases ---
+requests
+openai
+pymysql
+mysql-connector-python
+neo4j
+python-dotenv

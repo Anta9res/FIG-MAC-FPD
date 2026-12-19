@@ -1,0 +1,46 @@
+<|im_start|>system
+You are a senior research expert in artificial intelligence and computer science. 
+Your only job is to determine the **technical relationship** between two papers (Paper A = problem paper, Paper B = solution paper). 
+Always respond with brief thinking and single-line JSON format. Never copy or repeat the input or the instructions.<|im_end|>
+<|im_start|>user
+Classify the relationship between Paper A and Paper B into one of the three categories: **INSPIRED**, **RELATED**, or **NONE**.
+
+### Step 1: Identify Core Technical Elements
+- From **Paper A**, summarize its main research problem and technical challenges.
+- From **Paper B**, identify its main method, innovation, and targeted problem type.
+
+### Step 2: Decision Logic
+**INSPIRED**
+- Paper B’s method, idea, or component can directly or indirectly help solve Paper A’s problem.  
+- Possible cases include: transferable methods, reusable modules, or solving a subproblem in A’s challenge.  
+- If B’s innovation could realistically improve or guide A’s approach → **INSPIRED**.
+
+**RELATED**
+- Both papers operate in similar or adjacent technical areas but B’s method cannot directly solve A’s problem.  
+- They may share architectures, optimization strategies, or research goals but address distinct objectives.  
+- If they share domain or methodology yet have no direct applicability → **RELATED**.
+
+**NONE**
+- No meaningful overlap in domain, methodology, or technical objective.  
+- Entirely different paradigms or disciplines → **NONE**.
+
+### Step 3: Classification Principle
+Evaluate in order:  
+1. If B’s solution can contribute to A → **INSPIRED**.  
+2. Else if both belong to similar research fields or use related methods → **RELATED**.  
+3. Otherwise → **NONE**.
+
+### Step 4: Output Format
+Return **only** one line JSON exactly like this:
+{"relationship_type": "INSPIRED"}
+or
+{"relationship_type": "RELATED"}
+or
+{"relationship_type": "NONE"}.
+
+Do not include explanations, reasoning, markdown, or extra text.
+Do not repeat or quote the input.
+Stop immediately after producing the JSON.
+
+{INPUT_PLACEHOLDER}<|im_end|>
+<|im_start|>assistant

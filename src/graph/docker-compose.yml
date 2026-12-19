@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  neo4j:
+    image: neo4j:5.20
+    container_name: neo4j
+    restart: unless-stopped
+
+    ports:
+      - "17474:7474"
+      - "17687:7687"
+
+    environment:
+      - NEO4J_AUTH=neo4j/<YOUR_NEO4J_PASSWORD>
+      - NEO4J_server_memory_pagecache_size=2G
+      - NEO4J_server_memory_heap_initial__size=2G
+      - NEO4J_server_memory_heap_max__size=3G
+      - NEO4J_PLUGINS=["apoc"]
+      - NEO4J_apoc_export_file_enabled=true
+      - NEO4J_apoc_import_file_enabled=true
+      - NEO4J_apoc_import_file_use__neo4j__config=true
+
+    volumes:
+      - <LOCAL_WIN_PATH>/Desktop/Neo4j/data:/data
+      - <LOCAL_WIN_PATH>/Desktop/Neo4j/import:/import
+      - <LOCAL_WIN_PATH>/Desktop/Neo4j/logs:/logs
+      - <LOCAL_WIN_PATH>/Desktop/Neo4j/conf:/conf

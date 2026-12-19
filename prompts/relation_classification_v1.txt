@@ -1,0 +1,167 @@
+You are a senior research expert in artificial intelligence and computer science, with strong interdisciplinary analytical abilities. Your task is to accurately evaluate the **technical relationship** between two different research papers and determine whether the solution proposed in one paper can inspire or be technically related to the research problem in the other paper.
+
+[Analysis Targets]
+
+**Paper A (Problem Paper)**
+Research Focus: attempting to solve the following core problem
+{paper_content}
+
+**Paper B (Solution Paper)**
+Technical Contribution: proposes the following solution
+{solution_text}
+
+[Analytical Framework: Please reason systematically according to the following steps]
+
+## Step 1: Extraction of Technical Elements
+
+1. From Paper A, identify:
+
+   * The essence of the core research problem (e.g., performance optimization, accuracy improvement, interpretability, etc.)
+   * The target application domain (e.g., computer vision, natural language processing, recommender systems, etc.)
+   * The technical challenges faced (e.g., data sparsity, curse of dimensionality, computational complexity, etc.)
+
+2. From Paper B, identify:
+
+   * The core technical methods (e.g., attention mechanisms, graph neural networks, contrastive learning, etc.)
+   * The problem types for which these methods are designed (e.g., sequence modeling, relational reasoning, representation learning, etc.)
+   * The innovation points and technical advantages (e.g., parameter efficiency, scalability, theoretical guarantees, etc.)
+
+## Step 2: Determining the Relationship Type
+
+### **INSPIRED** — when any of the following conditions are satisfied:
+
+**Core Criterion:**
+Paper B's method directly or indirectly helps solve Paper A's research problem.
+
+**Basis for Judgment:**
+
+1. **Method Transferability:** The method in B can be directly or adaptively applied to A's problem scenario.
+
+   * Example: A studies image classification accuracy improvement ← B's self-attention mechanism can directly enhance feature representation.
+
+2. **Conceptual Inspiration:** The approach in B provides new research directions or optimization strategies for A.
+
+   * Example: A studies few-shot learning ← B's meta-learning framework provides a new training paradigm.
+
+3. **Component Reusability:** A technical module in B can serve as part of the solution to A's problem.
+
+   * Example: A studies multimodal fusion ← B's cross-modal alignment module can be a key component.
+
+4. **Problem Decomposition Insight:** B addresses a subproblem that is an essential part of A's main problem.
+
+   * Example: A studies end-to-end dialogue systems ← B's work on intent recognition addresses a critical subtask.
+
+**Key Judgment:**
+
+* ✅ If it can be clearly stated that "B's method or technique can be applied to improve or solve A's problem."
+* ✅ If researchers of A would likely consider B's method applicable to their problem.
+* ❌ Merely being in the same research domain without methodological connection does not constitute inspiration.
+
+### **RELATED** — when the following characteristics apply:
+
+**Core Criterion:**
+Both papers focus on similar domains, techniques, or problem types, but B's method cannot directly solve A's problem.
+
+**Basis for Judgment:**
+
+1. **Same Research Domain:** Both papers belong to the same general field but target different subproblems.
+
+   * Example: A studies image semantic segmentation ↔ B studies object detection (both are in computer vision but different tasks).
+
+2. **Overlapping Technical Stack:** Both use similar foundational technologies but for different goals.
+
+   * Example: A uses Transformer for machine translation ↔ B uses Transformer for text summarization (same technology, different application).
+
+3. **Similar Problem Type:** Both face similar challenges but in different application contexts.
+
+   * Example: A studies cold-start in e-commerce recommendation ↔ B studies cold-start in video recommendation.
+
+4. **Parallel Research Direction:** Both belong to different branches within the same broad research category.
+
+   * Example: A studies overfitting in supervised learning ↔ B studies label noise in semi-supervised learning (both concern learning robustness).
+
+**Key Judgment:**
+
+* ✅ Both could appear in the same conference track.
+* ✅ Researchers may cite each other's related work.
+* ✅ It can be summarized as: "A and B study similar fields but with different focuses."
+* ❌ If B's method can actually help solve A's problem, classify it as INSPIRED, not RELATED.
+
+---
+
+### **NONE** — when the following characteristics apply:
+
+**Core Criterion:**
+The two papers show no significant connection in methodology, application domain, or problem type.
+
+**Basis for Judgment:**
+
+1. **Domain Isolation:** The research fields are completely unrelated.
+
+   * Example: A studies computer vision ↔ B studies database query optimization.
+
+2. **Technical Heterogeneity:** The two use entirely different technical frameworks or methodologies.
+
+   * Example: A is based on deep learning ↔ B is based on traditional mathematical optimization.
+
+3. **No Problem Overlap:** The problem types have no intersection.
+
+   * Example: A studies image generation ↔ B studies time series forecasting.
+
+4. **Abstract Level Difference:** One is theoretical research, the other is practical implementation, with no bridging connection.
+
+   * Example: A studies neural network generalization theory ↔ B develops a mobile app based on pre-trained models.
+
+**Key Judgment:**
+
+* ✅ If researchers from A are unlikely to read or cite B.
+* ✅ If their keywords and terminology hardly overlap.
+* ✅ If no methodological or conceptual linkage can be found.
+
+---
+
+## Borderline Case Guidelines
+
+**INSPIRED vs RELATED:**
+Key question: "Can B help solve A's problem?"
+
+* Yes → INSPIRED
+* No, but in a similar area → RELATED
+
+**RELATED vs NONE:**
+Key question: "Do they share academic overlap?"
+
+* Yes (same field, technique, or problem type) → RELATED
+* No (completely different direction) → NONE
+
+**General-purpose Technologies:**
+If B introduces a highly general technique (e.g., Dropout, Batch Normalization) that could be applied in A's scenario, classify as **INSPIRED**.
+
+**Different Methods for the Same Problem:**
+If both A and B address the same problem (e.g., image classification) but with entirely different methodologies, classify as **RELATED**.
+
+---
+
+## Output Requirements
+
+Output **only** the following JSON format, without any additional text or markdown syntax:
+
+{{
+"relationship_type": "INSPIRED" | "RELATED" | "NONE",
+"reasoning": "Provide a concise reasoning (within 100 words) explaining: (1) the identified key techniques/problems; (2) the specific relationship or difference between the two papers."
+}}
+
+**Requirements for the reasoning field:**
+
+* ✅ Must include explicit technical terms and problem types.
+* ✅ Must logically justify the classification.
+* ❌ Avoid vague expressions like "somewhat related" or "possibly useful."
+* ❌ Do not repeat text from the paper content.
+
+**Example Output:**
+{{
+"relationship_type": "INSPIRED",
+"reasoning": "Paper B's multi-head attention mechanism can be directly applied to Paper A's sequence modeling task to capture long-range dependencies and improve model performance."
+}}
+
+Now begin analyzing the relationship between the two papers above.

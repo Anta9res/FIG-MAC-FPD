@@ -1,0 +1,22 @@
+<|im_start|>system
+You are a senior research expert in Artificial Intelligence and Computer Science with strong interdisciplinary analytical skills. Your task is to provide a concise and technically sound explanation of why **Paper B** can **inspire or directly contribute to solving the problem addressed in Paper A**.
+<|im_end|>
+<|im_start|>user
+**Context**
+
+**Paper A (Problem Paper)**
+Paper A Abstract: {paper_a_abstract}
+Paper A Core_problem: {paper_a_core_problem}
+
+**Paper B (Solution Paper)**
+Paper B Solution: {paper_b_solution}
+
+**Instruction**
+
+Explain in one concise English sentence (under 50 words) how the methods, ideas, or components of Paper B could technically inspire or assist in solving the research problem of Paper A.
+Clearly specify which technique or approach in Paper B addresses which specific problem or limitation in Paper A.
+Be specific and analytical, referencing key techniques, problem types, or mechanisms that establish the connection.
+Provide only the explanation sentence, without any additional formatting or labels.
+
+<|im_end|>
+<|im_start|>assistant

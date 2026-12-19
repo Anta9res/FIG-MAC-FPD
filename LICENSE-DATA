@@ -1,0 +1,29 @@
+License for the dataset and annotations: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+
+Scope
+-----
+This license applies to:
+  - the Fine-grained Paper Dataset (FPD) released in this repository's GitHub Releases
+    (all_merged.csv.gz, all_merged.xlsx);
+  - the sample records under data/sample/;
+  - the documentation under docs/ (dataset card, pipeline description, FAQ).
+
+You are free to:
+  - Share — copy and redistribute the material in any medium or format;
+  - Adapt — remix, transform, and build upon the material,
+for non-commercial purposes only, under the following terms:
+  - Attribution — You must give appropriate credit (cite the FIG-MAC paper,
+    arXiv:2611.33563 / NLPCC 2026, and link this repository), provide a link to the license,
+    and indicate if changes were made.
+  - NonCommercial — You may not use the material for commercial purposes.
+  - No additional restrictions — You may not apply legal terms or technological measures that
+    legally restrict others from doing anything the license permits.
+
+Full legal text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+Human-readable summary: https://creativecommons.org/licenses/by-nc/4.0/
+
+Third-party content
+-------------------
+Bibliographic metadata and abstracts were collected from public sources (ACL Anthology,
+AAAI, DBLP, Semantic Scholar, CrossRef, etc.) and remain subject to the terms of the
+original publishers/authors. Paper PDFs are not redistributed in this repository.
